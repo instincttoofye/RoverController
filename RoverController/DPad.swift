@@ -35,13 +35,38 @@ struct DPadShape: Shape {
 }
 
 struct DPad: View {
+    let onCommand: (RoverCommand) -> Void
+    
     var body: some View {
-        DPadShape()
-            .fill(Color(white: 0.2))
-            .frame(width: 270, height: 270)
-    }
-}
+        ZStack {
+            DPadShape()
+                .fill(Color(white: 0.18))
 
-#Preview {
-    DPad()
+            directionButton(.forward, icon: "chevron.up")
+                .offset(y: -90)
+            directionButton(.backward, icon: "chevron.down")
+                .offset(y: 90)
+            directionButton(.leftward, icon: "chevron.left")
+                .offset(x: -90)
+            directionButton(.rightward, icon: "chevron.right")
+                .offset(x: 90)
+        }
+        .frame(width: 270, height: 270)
+    }
+    
+    private func directionButton(
+        _ command: RoverCommand,
+        icon: String
+    ) -> some View {
+        Button {
+            onCommand(command)
+        } label: {
+            Image(systemName: icon)
+                .font(.system(size: 28, weight: .bold))
+                .foregroundStyle(.white)
+                .frame(width: 90, height: 90)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+    }
 }

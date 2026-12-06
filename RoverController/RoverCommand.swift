@@ -8,8 +8,8 @@ import Foundation
 
 enum RoverCommand: String {
     case forward
-    case back
-    case left
-    case right
+    case backward = "back"
+    case leftward = "left"
+    case rightward = "right"
     case stop
 }
