@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		EA1E19E230C4FF7B00BDF44E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA1E19C930C4FF7900BDF44E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA1E19D030C4FF7900BDF44E;
+			remoteInfo = RoverController;
+		};
+		EA1E19EC30C4FF7B00BDF44E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA1E19C930C4FF7900BDF44E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA1E19D030C4FF7900BDF44E;
+			remoteInfo = RoverController;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EA1E19D130C4FF7900BDF44E /* RoverController.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoverController.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA1E19E130C4FF7B00BDF44E /* RoverControllerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoverControllerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA1E19EB30C4FF7B00BDF44E /* RoverControllerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoverControllerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EA1E19D330C4FF7900BDF44E /* RoverController */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RoverController;
+			sourceTree = "<group>";
+		};
+		EA1E19E430C4FF7B00BDF44E /* RoverControllerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RoverControllerTests;
+			sourceTree = "<group>";
+		};
+		EA1E19EE30C4FF7B00BDF44E /* RoverControllerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RoverControllerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EA1E19CE30C4FF7900BDF44E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA1E19DE30C4FF7B00BDF44E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA1E19E830C4FF7B00BDF44E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EA1E19C830C4FF7900BDF44E = {
+			isa = PBXGroup;
+			children = (
+				EA1E19D330C4FF7900BDF44E /* RoverController */,
+				EA1E19E430C4FF7B00BDF44E /* RoverControllerTests */,
+				EA1E19EE30C4FF7B00BDF44E /* RoverControllerUITests */,
+				EA1E19D230C4FF7900BDF44E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EA1E19D230C4FF7900BDF44E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA1E19D130C4FF7900BDF44E /* RoverController.app */,
+				EA1E19E130C4FF7B00BDF44E /* RoverControllerTests.xctest */,
+				EA1E19EB30C4FF7B00BDF44E /* RoverControllerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EA1E19D030C4FF7900BDF44E /* RoverController */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA1E19F530C4FF7B00BDF44E /* Build configuration list for PBXNativeTarget "RoverController" */;
+			buildPhases = (
+				EA1E19CD30C4FF7900BDF44E /* Sources */,
+				EA1E19CE30C4FF7900BDF44E /* Frameworks */,
+				EA1E19CF30C4FF7900BDF44E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EA1E19D330C4FF7900BDF44E /* RoverController */,
+			);
+			name = RoverController;
+			packageProductDependencies = (
+			);
+			productName = RoverController;
+			productReference = EA1E19D130C4FF7900BDF44E /* RoverController.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EA1E19E030C4FF7B00BDF44E /* RoverControllerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA1E19F830C4FF7B00BDF44E /* Build configuration list for PBXNativeTarget "RoverControllerTests" */;
+			buildPhases = (
+				EA1E19DD30C4FF7B00BDF44E /* Sources */,
+				EA1E19DE30C4FF7B00BDF44E /* Frameworks */,
+				EA1E19DF30C4FF7B00BDF44E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA1E19E330C4FF7B00BDF44E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA1E19E430C4FF7B00BDF44E /* RoverControllerTests */,
+			);
+			name = RoverControllerTests;
+			packageProductDependencies = (
+			);
+			productName = RoverControllerTests;
+			productReference = EA1E19E130C4FF7B00BDF44E /* RoverControllerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EA1E19EA30C4FF7B00BDF44E /* RoverControllerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA1E19FB30C4FF7B00BDF44E /* Build configuration list for PBXNativeTarget "RoverControllerUITests" */;
+			buildPhases = (
+				EA1E19E730C4FF7B00BDF44E /* Sources */,
+				EA1E19E830C4FF7B00BDF44E /* Frameworks */,
+				EA1E19E930C4FF7B00BDF44E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA1E19ED30C4FF7B00BDF44E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA1E19EE30C4FF7B00BDF44E /* RoverControllerUITests */,
+			);
+			name = RoverControllerUITests;
+			packageProductDependencies = (
+			);
+			productName = RoverControllerUITests;
+			productReference = EA1E19EB30C4FF7B00BDF44E /* RoverControllerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA1E19C930C4FF7900BDF44E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					EA1E19D030C4FF7900BDF44E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					EA1E19E030C4FF7B00BDF44E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = EA1E19D030C4FF7900BDF44E;
+					};
+					EA1E19EA30C4FF7B00BDF44E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = EA1E19D030C4FF7900BDF44E;
+					};
+				};
+			};
+			buildConfigurationList = EA1E19CC30C4FF7900BDF44E /* Build configuration list for PBXProject "RoverController" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EA1E19C830C4FF7900BDF44E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EA1E19D230C4FF7900BDF44E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EA1E19D030C4FF7900BDF44E /* RoverController */,
+				EA1E19E030C4FF7B00BDF44E /* RoverControllerTests */,
+				EA1E19EA30C4FF7B00BDF44E /* RoverControllerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EA1E19CF30C4FF7900BDF44E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA1E19DF30C4FF7B00BDF44E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA1E19E930C4FF7B00BDF44E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EA1E19CD30C4FF7900BDF44E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA1E19DD30C4FF7B00BDF44E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA1E19E730C4FF7B00BDF44E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EA1E19E330C4FF7B00BDF44E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA1E19D030C4FF7900BDF44E /* RoverController */;
+			targetProxy = EA1E19E230C4FF7B00BDF44E /* PBXContainerItemProxy */;
+		};
+		EA1E19ED30C4FF7B00BDF44E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA1E19D030C4FF7900BDF44E /* RoverController */;
+			targetProxy = EA1E19EC30C4FF7B00BDF44E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EA1E19F330C4FF7B00BDF44E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EA1E19F430C4FF7B00BDF44E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EA1E19F630C4FF7B00BDF44E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RoverController/Preview Content\"";
+				DEVELOPMENT_TEAM = T69CTRUUYT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zach-baron.RoverController";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EA1E19F730C4FF7B00BDF44E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RoverController/Preview Content\"";
+				DEVELOPMENT_TEAM = T69CTRUUYT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zach-baron.RoverController";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA1E19F930C4FF7B00BDF44E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T69CTRUUYT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zach-baron.RoverControllerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RoverController.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RoverController";
+			};
+			name = Debug;
+		};
+		EA1E19FA30C4FF7B00BDF44E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T69CTRUUYT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zach-baron.RoverControllerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RoverController.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RoverController";
+			};
+			name = Release;
+		};
+		EA1E19FC30C4FF7B00BDF44E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T69CTRUUYT;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zach-baron.RoverControllerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RoverController;
+			};
+			name = Debug;
+		};
+		EA1E19FD30C4FF7B00BDF44E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T69CTRUUYT;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zach-baron.RoverControllerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RoverController;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EA1E19CC30C4FF7900BDF44E /* Build configuration list for PBXProject "RoverController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA1E19F330C4FF7B00BDF44E /* Debug */,
+				EA1E19F430C4FF7B00BDF44E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA1E19F530C4FF7B00BDF44E /* Build configuration list for PBXNativeTarget "RoverController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA1E19F630C4FF7B00BDF44E /* Debug */,
+				EA1E19F730C4FF7B00BDF44E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA1E19F830C4FF7B00BDF44E /* Build configuration list for PBXNativeTarget "RoverControllerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA1E19F930C4FF7B00BDF44E /* Debug */,
+				EA1E19FA30C4FF7B00BDF44E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA1E19FB30C4FF7B00BDF44E /* Build configuration list for PBXNativeTarget "RoverControllerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA1E19FC30C4FF7B00BDF44E /* Debug */,
+				EA1E19FD30C4FF7B00BDF44E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EA1E19C930C4FF7900BDF44E /* Project object */;
+}
