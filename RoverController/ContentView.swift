@@ -8,11 +8,18 @@
 import SwiftUI
 
 struct ContentView: View {
+    let roverController  = RoverController()
     var body: some View {
         VStack(spacing: 16){
-            DPad()
+            DPad(onCommand: { command in
+                Task {
+                    await roverController.sendCommand(command)
+                }
+            })
             Button {
-                // Stop action
+                Task{
+                    await roverController.sendCommand(.stop)
+                }
             } label: {
                 Text("Stop")
                     .font(.system(size: 20, weight: .bold))

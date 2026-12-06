@@ -29,9 +29,22 @@
 		EA1E19EB30C4FF7B00BDF44E /* RoverControllerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoverControllerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		EA1E1A0530C5052B00BDF44E /* Exceptions for "RoverController" folder in "RoverController" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = EA1E19D030C4FF7900BDF44E /* RoverController */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		EA1E19D330C4FF7900BDF44E /* RoverController */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EA1E1A0530C5052B00BDF44E /* Exceptions for "RoverController" folder in "RoverController" target */,
+			);
 			path = RoverController;
 			sourceTree = "<group>";
 		};
@@ -399,6 +412,8 @@
 				DEVELOPMENT_TEAM = T69CTRUUYT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RoverController/Info.plist;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Required to communicate with the rover over Wi-Fi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +443,8 @@
 				DEVELOPMENT_TEAM = T69CTRUUYT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RoverController/Info.plist;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Required to communicate with the rover over Wi-Fi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
